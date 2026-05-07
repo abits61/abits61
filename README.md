@@ -69,6 +69,15 @@ class AbdussamedSancak:
 
 ---
 
+## 🎓 Ausbildung & Weiterbildung
+
+| Zeitraum | Institution | Abschluss |
+|---|---|---|
+| 2025 – heute | **IBB Institut für Berufliche Bildung** | IT-Umschulung – Fachinformatiker Anwendungsentwicklung (FIAE) 🚀 |
+| 09/2008 – 12/2010 | **Berufsausbildung** | Hochbaufacharbeiter |
+
+---
+
 ## 📊 GitHub Statistiken
 
 <div align="center">
