@@ -1,6 +1,6 @@
-<div align="center">
+﻿<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=3776ab&height=200&section=header&text=Abdussamed%20Sancak&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fachinformatiker%20Anwendungsentwicklung&descAlignY=58&descSize=20&descColor=ffd43b" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=3776ab&height=200&section=header&text=Abdussamed%20Sancak&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Fachinformatiker%20Anwendungsentwicklung%20%7C%20SAP%20%7C%20Python&descAlignY=58&descSize=18&descColor=ffd43b" width="100%"/>
 
 </div>
 
@@ -8,6 +8,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdussamed_Sancak-0077b5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdussamed-sancak-606a093a8/)
 [![GitHub](https://img.shields.io/badge/GitHub-abits61-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abits61)
+[![Quiz](https://img.shields.io/badge/🐍_Python_Quiz-Live-27ae60?style=for-the-badge)](https://abits61.github.io/python-lek-quiz/)
 [![Standort](https://img.shields.io/badge/📍_Ansbach-Deutschland-e74c3c?style=for-the-badge)](https://github.com/abits61)
 
 </div>
@@ -23,11 +24,19 @@ class AbdussamedSancak:
         self.standort   = "Ansbach, Deutschland 🇩🇪"
         self.ausbildung = "Fachinformatiker Anwendungsentwicklung (FIAE)"
         self.status     = "IT-Umschulung – aktiv lernend 🚀"
-        self.interessen = ["Backend-Entwicklung", "Datenbanken", "Algorithmen"]
+        self.staerken   = [
+            "Analytisches Denken",
+            "Schnelle Auffassungsgabe",
+            "Prozessoptimierung",
+            "SAP-Erfahrung (PP/MM)",
+            "Schnittstelle IT & Produktion"
+        ]
 
     def sag_hallo(self):
         print("Hey! Schön dass du mein Profil besuchst 👋")
 ```
+
+> *Analytisch denkend und eigenmotiviert – mit großem Interesse an Softwareentwicklung und Prozessoptimierung. Durch meine schnelle Auffassungsgabe eigne ich mir neue Technologien rasch an und setze sie effizient zur Digitalisierung von Produktionsabläufen ein.*
 
 ---
 
@@ -38,11 +47,25 @@ class AbdussamedSancak:
 ![Python](https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logo=python&logoColor=ffd43b)
 ![HTML5](https://img.shields.io/badge/HTML5-e34c26?style=for-the-badge&logo=html5&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479a1?style=for-the-badge&logo=mysql&logoColor=white)
+![SAP](https://img.shields.io/badge/SAP_PP%2FMM-0faaff?style=for-the-badge&logo=sap&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-f05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Microsoft Office](https://img.shields.io/badge/Microsoft_Office-d83b01?style=for-the-badge&logo=microsoftoffice&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007acc?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 </div>
+
+---
+
+## 💼 Berufserfahrung
+
+| Zeitraum | Unternehmen | Position |
+|---|---|---|
+| 03/2022 – 12/2024 | **TE Connectivity** | Operator – SAP-gestützte Produktion & Digitalisierung |
+| 09/2014 – 04/2021 | **Rehau** | Produktionsmitarbeiter mit SAP-/IT-Aufgaben |
+| 07/2021 – 02/2022 | **German Printers** | Fahrer – Logistik & Zustellung |
+| 01/2013 – 06/2014 | **GLS / UPS** | Paketfahrer / Kurierfahrer |
+| 01/2012 – 12/2012 | **Firma Oechsler** | Produktionshelfer |
+| 01/2011 – 12/2011 | **Firma Sellner** | Qualitätsprüfer / Produktionsmitarbeiter |
 
 ---
 
@@ -71,10 +94,6 @@ class AbdussamedSancak:
 
 </div>
 
-| Projekt | Beschreibung | Tech |
-|---|---|---|
-| [🐍 Python LEK Quiz](https://abits61.github.io/python-lek-quiz/) | Interaktives Quiz zur Prüfungsvorbereitung – 220+ Fragen in 11 Kategorien | HTML · JS · CSS |
-
 ---
 
 ## 📈 Lernfortschritt
@@ -84,6 +103,7 @@ Python      ████████████████░░░░   80%
 HTML/CSS    ██████████████░░░░░░   70%
 SQL         ████████████░░░░░░░░   60%
 Git         ██████████████░░░░░░   70%
+SAP PP/MM   ████████████████████  100%
 Algorithmen ██████████░░░░░░░░░░   50%
 ```
 
@@ -93,8 +113,6 @@ Algorithmen ██████████░░░░░░░░░░   50%
 
 <div align="center">
 
-Ich freue mich über Vernetzung und Austausch!
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn_–_Abdussamed_Sancak-0077b5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdussamed-sancak-606a093a8/)
 
 </div>
@@ -103,7 +121,7 @@ Ich freue mich über Vernetzung und Austausch!
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=3776ab&height=100&section=footer&fontColor=ffffff" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=3776ab&height=100&section=footer" width="100%"/>
 
 <sub>⭐ Wenn dir eines meiner Projekte gefällt, freue ich mich über einen Stern!</sub>
 
