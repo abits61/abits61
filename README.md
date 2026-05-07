@@ -100,8 +100,22 @@ class AbdussamedSancak:
 <div align="center">
 
 [![Python LEK Quiz](https://github-readme-stats.vercel.app/api/pin/?username=abits61&repo=python-lek-quiz&theme=tokyonight&hide_border=true&title_color=ffd43b&text_color=ffffff&bg_color=0d1117&icon_color=3776ab)](https://github.com/abits61/python-lek-quiz)
+[![Taschenrechner](https://github-readme-stats.vercel.app/api/pin/?username=abits61&repo=python-taschenrechner&theme=tokyonight&hide_border=true&title_color=ffd43b&text_color=ffffff&bg_color=0d1117&icon_color=3776ab)](https://github.com/abits61/python-taschenrechner)
+[![To-Do Liste](https://github-readme-stats.vercel.app/api/pin/?username=abits61&repo=python-todo-liste&theme=tokyonight&hide_border=true&title_color=ffd43b&text_color=ffffff&bg_color=0d1117&icon_color=3776ab)](https://github.com/abits61/python-todo-liste)
+[![Passwort-Generator](https://github-readme-stats.vercel.app/api/pin/?username=abits61&repo=python-passwort-generator&theme=tokyonight&hide_border=true&title_color=ffd43b&text_color=ffffff&bg_color=0d1117&icon_color=3776ab)](https://github.com/abits61/python-passwort-generator)
+[![BMI-Rechner](https://github-readme-stats.vercel.app/api/pin/?username=abits61&repo=python-bmi-rechner&theme=tokyonight&hide_border=true&title_color=ffd43b&text_color=ffffff&bg_color=0d1117&icon_color=3776ab)](https://github.com/abits61/python-bmi-rechner)
+[![Währungsrechner](https://github-readme-stats.vercel.app/api/pin/?username=abits61&repo=python-waehrungsrechner&theme=tokyonight&hide_border=true&title_color=ffd43b&text_color=ffffff&bg_color=0d1117&icon_color=3776ab)](https://github.com/abits61/python-waehrungsrechner)
 
 </div>
+
+| Projekt | Beschreibung | Tech |
+|---|---|---|
+| [🐍 Python LEK Quiz](https://abits61.github.io/python-lek-quiz/) | Interaktives Quiz zur Prüfungsvorbereitung – 220+ Fragen | HTML · JS · CSS |
+| [🧮 Taschenrechner](https://github.com/abits61/python-taschenrechner) | Vollwertiger Rechner mit moderner GUI | Python · Tkinter |
+| [📝 To-Do Liste](https://github.com/abits61/python-todo-liste) | Aufgabenverwaltung mit JSON-Speicherung | Python · Tkinter |
+| [🔐 Passwort-Generator](https://github.com/abits61/python-passwort-generator) | Sichere Passwörter mit konfigurierbaren Optionen | Python · Tkinter |
+| [⚖️ BMI-Rechner](https://github.com/abits61/python-bmi-rechner) | BMI berechnen mit Kategorien-Anzeige | Python · Tkinter |
+| [💱 Währungsrechner](https://github.com/abits61/python-waehrungsrechner) | Live-Wechselkurse per API | Python · Tkinter · API |
 
 ---
 
